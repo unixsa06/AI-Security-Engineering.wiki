@@ -27,6 +27,9 @@ CI/CD security for AI workloads
 
 ## Engagement Models
 Fractional AI Security Advisor
+
 AI Security Architecture Review
+
 AI Red Team Assessments
+
 AI Governance Program Design
