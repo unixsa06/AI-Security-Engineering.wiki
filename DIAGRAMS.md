@@ -1,6 +1,4 @@
-Diagram 1
-AI Security Architecture
-Copy code
+# Diagram 1 : AI Security Architecture
 
 User
    ↓
@@ -14,13 +12,14 @@ LLM Service
 Vector Database
    ↓
 Enterprise Data
-Security layers:
+
+### Security layers:
 IAM
 data masking
 monitoring
 anomaly detection
-Diagram 2
-AI Threat Model
+
+# Diagram 2 : AI Threat Model
 Threats
 prompt injection
 adversarial inputs
@@ -32,9 +31,9 @@ input validation
 model monitoring
 dataset validation
 RBAC
-Diagram 3
-Secure ML Pipeline
-Copy code
+
+# Diagram 3 : Secure ML Pipeline
+
 
 Training Data
    ↓
@@ -47,19 +46,18 @@ Security Scanning
 Model Registry
    ↓
 Deployment Pipeline
-Security checks:
+### Security checks:
 dataset integrity
 model artifact signing
 vulnerability scanning
-Diagram 4
-AI Governance Framework
+# Diagram 4 : AI Governance Framework
 Layers
 Policy
 Risk Management
 Security Controls
 Monitoring
 Compliance
-Frameworks:
+### Frameworks:
 NIST AI RMF
 ISO 42001
 SOC2 AI controls
