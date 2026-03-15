@@ -3,6 +3,8 @@ Welcome to the AI-Security-Engineering wiki!
 
 AI Security Engineering is a field that focuses on designing and implementing AI-powered solutions to protect systems, data, and applications from cyber threats. It combines expertise in artificial intelligence, machine learning, and cybersecurity to create robust and adaptive security measures.
 
+## Artifacts : https://github.com/unixsa06/AI-Security-Engineering/wiki/DIAGRAMS
+
 # Key Areas
 
 - *Threat Detection and Prevention*: AI-powered systems detect and prevent threats in real-time, identifying anomalies and predicting potential breaches.
